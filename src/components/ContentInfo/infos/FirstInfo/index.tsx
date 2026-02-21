@@ -7,11 +7,11 @@ export default function FirstInfo() {
       <div className="bg-section-top"></div>
       <div className="grow-container">
         <article>
-          <h1>Grow Together</h1>
+          <h1>Whatsapp integration</h1>
           <p>
-            Generate meaningful discussions with your audience and build a
-            strong, loyal community. Think of the insightful conversations you
-            miss out on with a feedback form.
+            We provide seamless WhatsApp integration, enabling you to connect
+            with customers on their preferred messaging platform and boost
+            engagement and response rates.
           </p>
         </article>
         <figure>

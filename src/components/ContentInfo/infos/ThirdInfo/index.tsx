@@ -7,11 +7,10 @@ export default function ThirdInfo() {
       <div className="bg-section-top-2"></div>
       <div className="user-container">
         <article>
-          <h1>Your Users</h1>
+          <h1>Invoicing</h1>
           <p>
-            It takes no time at all to integrate Huddle with your app's
-            authentication solution. This means, once signed in to your app,
-            your users can start chatting immediately.
+            We use AI tools to generate invoices and help you track payments
+            easily.
           </p>
         </article>
         <figure>

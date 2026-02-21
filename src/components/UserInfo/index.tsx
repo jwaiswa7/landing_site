@@ -9,16 +9,16 @@ export default function UserInfo() {
           src={assetsProject.userInfo.communities.source}
           alt={assetsProject.userInfo.communities.alt}
         />
-        <h1>1.4k+</h1>
-        <p>Communities Formed</p>
+        <h1>100+</h1>
+        <p>Happy Customers</p>
       </article>
       <article className="message">
         <img
           src={assetsProject.userInfo.messages.source}
           alt={assetsProject.userInfo.messages.alt}
         />
-        <h1>2.7m+</h1>
-        <p>Messages Sent</p>
+        <h1>1K+</h1>
+        <p>Connections</p>
       </article>
     </section>
   );

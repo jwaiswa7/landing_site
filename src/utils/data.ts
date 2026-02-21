@@ -53,11 +53,11 @@ export const assetsProject = {
     },
     phone: {
       source: phone,
-      alt: "phone logo"
+      alt: "phone logo",
     },
     emailIcon: {
       source: emailIcon,
-      alt: "email logo"
+      alt: "email logo",
     },
   },
 };

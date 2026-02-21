@@ -3,11 +3,12 @@ import "./style.sass";
 export default function IntroText() {
   return (
     <section className="intro-text">
-      <h1>Build The Community Your Fans Will Love</h1>
+      <h1>A better way to connect with your customers</h1>
       <article>
         <p>
-          Huddle re-imagines the way we build communities. You have a voice, but
-          so does your audience. Create connections with your users
+          We help you connect with your customers by generating valuable
+          insights into what they are looking for. Using our AI-powered tools,
+          you understand your customers better and make informed decisions.
         </p>
       </article>
       <button>Get Started For Free</button>

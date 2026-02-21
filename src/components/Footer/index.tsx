@@ -33,22 +33,24 @@ export default function Footer() {
             alt={assetsProject.footer.logob.alt}
           />
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris
-            nulla quam, hendrerit lacinia vestibulum a, ultrices quis sem.
+            Scheduleze is a platform that helps you connect with your customers
+            by generating valuable insights into what they are looking for.
+            Using our AI-powered tools, you understand your customers better and
+            make informed decisions.
           </p>
           <article className="phone-container">
             <img
               src={assetsProject.footer.phone.source}
               alt={assetsProject.footer.phone.alt}
             />
-            <p>Phone: +1-543-123-4567</p>
+            <p>Phone: +256 771 806 549</p>
           </article>
           <article className="email-container">
             <img
               src={assetsProject.footer.emailIcon.source}
               alt={assetsProject.footer.emailIcon.alt}
             />
-            <p>example@huddle.com</p>
+            <p>joshua@schedulze.com</p>
           </article>
           <ul className="social-links">
             <li>
