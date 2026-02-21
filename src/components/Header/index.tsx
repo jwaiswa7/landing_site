@@ -4,7 +4,7 @@ export default function Header() {
   return (
     <header>
       <figure>
-        <h1>Scheduleze</h1>
+        <span className="header__brand">Scheduleze</span>
       </figure>
       <a href="https://app.scheduleze.com" target="_blank" rel="noopener noreferrer" className="header__cta">
         Try us

@@ -27,12 +27,9 @@ export default function Footer() {
     <IconContext.Provider value={{ color: "#fff", size: "3em" }}>
       <footer>
         <section className="footer-container">
-          <h1>Scheduleze</h1>
+          <h2>Scheduleze</h2>
           <p>
-            Scheduleze is a platform that helps you connect with your customers
-            by generating valuable insights into what they are looking for.
-            Using our AI-powered tools, you understand your customers better and
-            make informed decisions.
+            Scheduleze helps tour operators and property managers in Uganda, Kenya, Rwanda and Tanzania connect with customers and grow their business. Get valuable insights, WhatsApp integration, and AI-powered tools to understand your customers and make informed decisions.
           </p>
           <article className="phone-container">
             <img
@@ -65,7 +62,7 @@ export default function Footer() {
           </ul>
         </section>
         <section className="form-footer">
-          <h1>Newsletter</h1>
+          <h2>Newsletter</h2>
           <p>
             To recieve tips on how to grow your community, sign up to our weekly
             newsletter. We’ll never send you spam or pass on your email address

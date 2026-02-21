@@ -7,7 +7,7 @@ export default function ThirdInfo() {
       <div className="bg-section-top-2"></div>
       <div className="user-container">
         <article>
-          <h1>Invoicing</h1>
+          <h2>Invoicing</h2>
           <p>
             We use AI tools to generate invoices and help you track payments
             easily.

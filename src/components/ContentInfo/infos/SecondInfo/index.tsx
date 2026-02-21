@@ -11,7 +11,7 @@ export default function SecondInfo() {
         />
       </figure>
       <article>
-        <h1>Intuitive dashboard</h1>
+        <h2>Intuitive dashboard</h2>
         <p>
           An intuitive dashboard that presents clear, real-time metrics to help
           you understand your company’s performance and uncover opportunities

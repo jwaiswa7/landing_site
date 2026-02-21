@@ -7,7 +7,7 @@ export default function FirstInfo() {
       <div className="bg-section-top"></div>
       <div className="grow-container">
         <article>
-          <h1>Whatsapp integration</h1>
+          <h2>WhatsApp integration</h2>
           <p>
             We provide seamless WhatsApp integration, enabling you to connect
             with customers on their preferred messaging platform and boost
