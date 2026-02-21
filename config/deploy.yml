@@ -1,0 +1,32 @@
+# Name of your application. Used to uniquely configure containers.
+service: schedulze_ui
+
+# Name of the container image.
+image: jwaiswa/schedulze_ui
+
+# Deploy to these servers.
+servers:
+  web:
+    - 144.91.116.81
+
+proxy:
+  ssl: true
+  host: schedulze.com
+  app_port: 80
+  healthcheck:
+    path: /
+
+# Credentials for your image host.
+registry:
+  username: jwaiswa
+
+  password:
+    - KAMAL_REGISTRY_PASSWORD
+
+# Configure builder setup.
+builder:
+  arch: amd64
+
+ssh:
+  user: deploy
+  port: 5522
