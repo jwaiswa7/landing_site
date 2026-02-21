@@ -11,7 +11,14 @@ export default function IntroText() {
           you understand your customers better and make informed decisions.
         </p>
       </article>
-      <button>Get Started For Free</button>
+      <a
+        href="https://app.schedulze.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="intro-text__cta"
+      >
+        Get Started For Free
+      </a>
     </section>
   );
 }

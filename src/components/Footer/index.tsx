@@ -27,11 +27,7 @@ export default function Footer() {
     <IconContext.Provider value={{ color: "#fff", size: "3em" }}>
       <footer>
         <section className="footer-container">
-          <img
-            className="logo-footer"
-            src={assetsProject.footer.logob.source}
-            alt={assetsProject.footer.logob.alt}
-          />
+          <h1>Scheduleze</h1>
           <p>
             Scheduleze is a platform that helps you connect with your customers
             by generating valuable insights into what they are looking for.
@@ -43,14 +39,18 @@ export default function Footer() {
               src={assetsProject.footer.phone.source}
               alt={assetsProject.footer.phone.alt}
             />
-            <p>Phone: +256 771 806 549</p>
+            <p> +256 771 806 549</p>
           </article>
           <article className="email-container">
             <img
               src={assetsProject.footer.emailIcon.source}
               alt={assetsProject.footer.emailIcon.alt}
             />
-            <p>joshua@schedulze.com</p>
+            <p>
+              <a href="mailto:joshua.waiswa@schedulze.com">
+                joshua.waiswa@schedulze.com
+              </a>
+            </p>
           </article>
           <ul className="social-links">
             <li>

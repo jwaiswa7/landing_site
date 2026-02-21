@@ -6,7 +6,9 @@ export default function Header() {
       <figure>
         <h1>Scheduleze</h1>
       </figure>
-      <button>Try us</button>
+      <a href="https://app.scheduleze.com" target="_blank" rel="noopener noreferrer" className="header__cta">
+        Try us
+      </a>
     </header>
   );
 }
