@@ -27,9 +27,13 @@ export default function Footer() {
     <IconContext.Provider value={{ color: "#fff", size: "3em" }}>
       <footer>
         <section className="footer-container">
-          <h2>Scheduleze</h2>
+          <h2>Schedulze</h2>
           <p>
-            Scheduleze helps tour operators and property managers in Uganda, Kenya, Rwanda and Tanzania connect with customers and grow their business. Get valuable insights, WhatsApp integration, and AI-powered tools to understand your customers and make informed decisions.
+            Schedulze helps tour operators and property managers in Uganda,
+            Kenya, Rwanda and Tanzania connect with customers and grow their
+            business. Get valuable insights, WhatsApp integration, and
+            AI-powered tools to understand your customers and make informed
+            decisions.
           </p>
           <article className="phone-container">
             <img
