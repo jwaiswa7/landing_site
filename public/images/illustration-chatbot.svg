@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <!-- Browser window frame -->
+  <rect x="20" y="20" width="360" height="260" rx="12" fill="#F5FAFF" stroke="#9333ea" stroke-width="2"/>
+  <rect x="20" y="20" width="360" height="36" rx="10" fill="#9333ea"/>
+  <circle cx="48" cy="38" r="5" fill="rgba(255,255,255,0.6)"/>
+  <circle cx="72" cy="38" r="5" fill="rgba(255,255,255,0.6)"/>
+  <circle cx="96" cy="38" r="5" fill="rgba(255,255,255,0.6)"/>
+  <!-- Bot message bubble -->
+  <path d="M 56 72 L 200 72 L 200 130 L 66 130 L 50 105 Z" fill="#E9D5FF" stroke="#c084fc" stroke-width="1"/>
+  <rect x="70" y="88" width="100" height="8" rx="4" fill="#9333ea" opacity="0.3"/>
+  <rect x="70" y="102" width="80" height="8" rx="4" fill="#9333ea" opacity="0.3"/>
+  <rect x="70" y="116" width="90" height="8" rx="4" fill="#9333ea" opacity="0.3"/>
+  <!-- User message bubble -->
+  <path d="M 200 155 L 344 155 L 360 175 L 344 200 L 200 200 Z" fill="#9333ea" stroke="#c084fc" stroke-width="1"/>
+  <rect x="220" y="172" width="100" height="8" rx="4" fill="white" opacity="0.9"/>
+  <rect x="220" y="186" width="70" height="8" rx="4" fill="white" opacity="0.9"/>
+  <!-- Bot response bubble -->
+  <path d="M 56 218 L 200 218 L 200 268 L 66 268 L 50 243 Z" fill="#E9D5FF" stroke="#c084fc" stroke-width="1"/>
+  <rect x="70" y="234" width="110" height="8" rx="4" fill="#9333ea" opacity="0.3"/>
+  <rect x="70" y="248" width="95" height="8" rx="4" fill="#9333ea" opacity="0.3"/>
+</svg>

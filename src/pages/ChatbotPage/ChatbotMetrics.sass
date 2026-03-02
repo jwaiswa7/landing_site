@@ -1,0 +1,73 @@
+@use '../../styles/variables'
+@use '../../styles/mixins'
+
+.chatbot-metrics
+    display: flex
+    flex-direction: column
+    width: 100%
+
+    .chatbot-metrics__curve
+        &.bg-section-top
+            background-image: url("/images/bg-section-top-desktop-2.svg")
+            background-repeat: no-repeat
+            background-size: 100% 100%
+            min-height: 150px
+            @media screen and (max-width: 65rem)
+                background-size: 100% 50%
+            @media screen and (max-width: 47rem)
+                background-image: url("/images/bg-section-top-mobile-2.svg")
+
+        &.bg-section-bottom
+            background-image: url("/images/bg-section-bottom-desktop-2.svg")
+            background-repeat: no-repeat
+            background-size: 100% 100%
+            min-height: 150px
+            @media screen and (max-width: 65rem)
+                background-size: 100% 50%
+            @media screen and (max-width: 47rem)
+                background-image: url("/images/bg-section-bottom-mobile-2.svg")
+
+    .chatbot-metrics__content
+        background-color: variables.$very-pale-blue
+        padding: 4rem 4rem 5rem
+        text-align: center
+
+        h2
+            font-family: variables.$font-headings
+            margin-bottom: 1rem
+
+        .chatbot-metrics__intro
+            max-width: 560px
+            margin: 0 auto 3rem
+            line-height: 1.6
+            color: variables.$very-dark-cyan
+
+        .chatbot-metrics__grid
+            display: flex
+            justify-content: center
+            gap: 2rem
+            flex-wrap: wrap
+            @media screen and (max-width: 47rem)
+                flex-direction: column
+                align-items: center
+
+        .chatbot-metrics__card
+            background: variables.$white
+            padding: 2rem
+            border-radius: 12px
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06)
+            max-width: 280px
+            transition: transform 0.2s
+            &:hover
+                transform: translateY(-4px)
+
+            h3
+                font-family: variables.$font-headings
+                font-size: 2.5rem
+                color: variables.$pink
+                margin-bottom: 0.5rem
+
+            p
+                color: variables.$very-dark-cyan
+                line-height: 1.5
+                font-size: 0.95rem

@@ -1,0 +1,67 @@
+@use '../../styles/variables'
+@use '../../styles/mixins'
+
+.chatbot-features
+    display: flex
+    flex-direction: column
+    width: 100%
+    margin: 1em 0
+    min-height: auto
+
+    .bg-section-top
+        background-image: url("/images/bg-section-top-desktop-1.svg")
+        background-repeat: no-repeat
+        background-size: 100% 100%
+        min-height: 200px
+        @media screen and (max-width: 65rem)
+            background-size: 100% 50%
+            background-position: bottom
+        @media screen and (max-width: 47rem)
+            background-image: url("/images/bg-section-top-mobile-1.svg")
+
+    .bg-section-bottom
+        background-image: url("/images/bg-section-bottom-desktop-1.svg")
+        background-repeat: no-repeat
+        background-size: 100% 100%
+        min-height: 200px
+        @media screen and (max-width: 65rem)
+            background-size: 100% 50%
+            background-position: top
+        @media screen and (max-width: 47rem)
+            background-image: url("/images/bg-section-bottom-mobile-1.svg")
+
+    .chatbot-features__container
+        @include mixins.center
+        justify-content: space-around
+        background-color: variables.$very-pale-blue
+        padding: 4rem 6rem
+        width: 100%
+        @media screen and (max-width: 65rem)
+            padding: 0 5rem
+        @media screen and (max-width: 47rem)
+            flex-direction: column-reverse
+            text-align: center
+            padding: 4rem 2em
+
+        article
+            width: 45%
+            @media screen and (max-width: 47rem)
+                width: 100%
+            h2
+                font-family: variables.$font-headings
+                margin-bottom: 0.5em
+            .chatbot-features__sub
+                font-size: 1.25rem
+                margin-top: 2rem
+            p
+                line-height: 1.6
+                margin-bottom: 1rem
+
+        figure
+            width: 45%
+            max-width: 400px
+            @media screen and (max-width: 47rem)
+                width: 100%
+                margin-bottom: 3rem
+            img
+                width: 100%

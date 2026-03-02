@@ -1,0 +1,43 @@
+@use '../../styles/variables'
+@use '../../styles/mixins'
+
+.chatbot-demo
+    text-align: center
+    padding: 5rem 2rem 6rem
+    background: variables.$white
+
+    h2
+        font-family: variables.$font-headings
+        margin-bottom: 1rem
+
+    .chatbot-demo__intro
+        max-width: 520px
+        margin: 0 auto 3rem
+        line-height: 1.6
+        color: variables.$very-dark-cyan
+
+    .chatbot-demo__box
+        max-width: 640px
+        margin: 0 auto
+
+    .chatbot-demo__placeholder
+        background: variables.$very-pale-blue
+        border: 2px dashed variables.$light-pink
+        border-radius: 16px
+        padding: 4rem 2rem
+        min-height: 280px
+        display: flex
+        flex-direction: column
+        align-items: center
+        justify-content: center
+        gap: 0.5rem
+
+        p
+            font-family: variables.$font-headings
+            font-size: 1.25rem
+            color: variables.$pink
+            margin-bottom: 0.5rem
+
+        span
+            color: variables.$gray
+            font-size: 0.95rem

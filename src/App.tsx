@@ -1,23 +1,13 @@
-import Header from "./components/Header";
-import IntroText from "./components/IntroText";
-import Illustration from "./components/Illustration";
-import UserInfo from "./components/UserInfo";
-import ContentInfo from "./components/ContentInfo";
-import SignUp from "./components/SignUp";
-import Footer from "./components/Footer";
+import { Routes, Route } from "react-router-dom";
+import LandingPage from "./pages/LandingPage";
+import ChatbotPage from "./pages/ChatbotPage";
 
 function App() {
   return (
-    <>
-      <Header />
-      <IntroText />
-      <Illustration />
-      <UserInfo />
-      <ContentInfo />
-      <SignUp />
-      <div className="bg-section-footer"></div>
-      <Footer />
-    </>
+    <Routes>
+      <Route path="/" element={<LandingPage />} />
+      <Route path="/chatbot" element={<ChatbotPage />} />
+    </Routes>
   );
 }
 

@@ -1,0 +1,28 @@
+@use '../../styles/variables'
+@use '../../styles/mixins'
+
+.chatbot-cta
+    @include mixins.center
+    flex-direction: column
+    justify-content: center
+    text-align: center
+    min-height: 50vh
+    margin-bottom: 2rem
+    padding: 4rem 2rem
+    @media screen and (max-width: 65rem)
+        min-height: 20vh
+
+    h1
+        font-family: variables.$font-headings
+        margin-bottom: 1rem
+
+    p
+        max-width: 420px
+        margin-bottom: 2rem
+        line-height: 1.6
+        color: variables.$very-dark-cyan
+
+    .chatbot-cta__button
+        @include mixins.button-sections
+        text-decoration: none
+        display: inline-block

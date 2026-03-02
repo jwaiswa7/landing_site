@@ -1,0 +1,25 @@
+@use '../../styles/variables'
+@use '../../styles/mixins'
+
+.chatbot-hero
+    text-align: center
+    padding: 4rem 2rem 6rem
+
+    h1
+        font-family: variables.$font-headings
+        margin-bottom: 1rem
+        @media screen and (max-width: 23rem)
+            word-break: break-all
+            padding: 0 1rem
+
+    article
+        max-width: 520px
+        margin: 2em auto
+        @media screen and (max-width: 29rem)
+            padding: 0 2rem
+            max-width: 100%
+
+    .chatbot-hero__cta
+        @include mixins.button-sections
+        text-decoration: none
+        display: inline-block

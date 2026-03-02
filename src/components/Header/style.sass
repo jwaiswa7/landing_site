@@ -1,3 +1,4 @@
+@use '../../styles/variables'
 @use '../../styles/mixins'
 
 header
@@ -13,6 +14,18 @@ header
         flex-direction: column
     .header__brand
         font-size: 2rem
+        text-decoration: none
+        color: inherit
+    .header__nav
+        @include mixins.center
+        gap: 1.5rem
+    .header__link
+        text-decoration: none
+        color: variables.$very-dark-cyan
+        font-weight: 600
+        transition: color 0.2s
+        &:hover
+            color: variables.$pink
     @media screen and (max-width: 47rem)
         figure img
             height: 20px
