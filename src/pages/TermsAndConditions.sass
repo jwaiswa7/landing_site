@@ -1,0 +1,112 @@
+@use '../styles/variables'
+@use '../styles/mixins'
+
+.legal-page
+    width: 100%
+
+.legal-hero
+    text-align: center
+    padding: 1rem 2rem 3.5rem
+
+    .legal-hero__inner
+        max-width: 900px
+        margin: 0 auto
+
+    .legal-hero__back
+        display: inline-block
+        margin-bottom: 1.25rem
+        text-decoration: none
+        font-weight: 600
+        color: variables.$very-dark-cyan
+        transition: color 0.2s ease-in-out
+        &:hover
+            color: variables.$pink
+
+    h1
+        font-family: variables.$font-headings
+        margin-bottom: 0.75rem
+        @media screen and (max-width: 23rem)
+            word-break: break-word
+            padding: 0 1rem
+
+    .legal-hero__meta
+        color: variables.$gray
+        font-weight: 600
+
+.legal-content
+    padding: 0 2rem 4rem
+
+    .legal-content__inner
+        max-width: 900px
+        margin: 0 auto
+
+.legal-section
+    padding: 2rem 0
+    border-top: 1px solid rgba(0, 37, 46, 0.08)
+
+    &:first-child
+        border-top: none
+        padding-top: 0
+
+    h2
+        font-family: variables.$font-headings
+        color: variables.$very-dark-cyan
+        margin-bottom: 0.75rem
+        font-size: 1.4rem
+
+    p
+        color: variables.$very-dark-cyan
+        opacity: 0.85
+        line-height: 1.8
+        margin-bottom: 0.9rem
+
+    a
+        color: variables.$pink
+        font-weight: 700
+        text-decoration: none
+        &:hover
+            text-decoration: underline
+
+.legal-list
+    margin: 0.75rem 0 1rem
+    padding-left: 1.25rem
+    color: variables.$very-dark-cyan
+    opacity: 0.85
+    line-height: 1.8
+
+    li
+        margin: 0.25rem 0
+
+.legal-section--contact
+    p
+        margin-bottom: 0.5rem
+
+.legal-bottom-cta
+    padding: 0 2rem 6rem
+
+    .legal-bottom-cta__inner
+        max-width: 900px
+        margin: 0 auto
+        background: variables.$very-pale-blue
+        border-radius: 18px
+        padding: 2.25rem 2rem
+        text-align: center
+
+    p
+        color: variables.$very-dark-cyan
+        font-weight: 600
+        margin-bottom: 1.25rem
+
+    .legal-bottom-cta__button
+        @include mixins.button-sections
+        text-decoration: none
+        display: inline-block
+        padding: 1.1em 3.5em
+
+@media screen and (max-width: 47rem)
+    .legal-hero,
+    .legal-content,
+    .legal-bottom-cta
+        padding-left: 2rem
+        padding-right: 2rem
+

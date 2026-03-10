@@ -1,4 +1,5 @@
 import { useState, ChangeEvent, FormEvent } from "react";
+import { Link } from "react-router-dom";
 import "./style.sass";
 import { assetsProject } from "../../utils/data";
 import { IconContext } from "react-icons";
@@ -64,6 +65,10 @@ export default function Footer() {
               <AiFillTwitterCircle />
             </li>
           </ul>
+          <nav className="footer-legal" aria-label="Legal">
+            <Link to="/pricing">Pricing</Link>
+            <Link to="/terms-and-conditions">Terms &amp; Conditions</Link>
+          </nav>
         </section>
         <section className="form-footer">
           <h2>Newsletter</h2>

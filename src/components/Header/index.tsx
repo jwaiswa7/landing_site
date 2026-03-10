@@ -13,6 +13,9 @@ export default function Header() {
         <Link to="/chatbot" className="header__link">
           Chatbot
         </Link>
+        <Link to="/pricing" className="header__link">
+          Pricing
+        </Link>
         <a
           href="https://app.schedulze.com"
           target="_blank"
